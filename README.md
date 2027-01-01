@@ -12,7 +12,7 @@
 1. Скачайте готовый **`Soundpad.AppImage`** из раздела [Releases](../../releases).
 2. Сделайте файл исполняемым и запустите:
    ```bash
-   chmod +x Soundpad-x86_64.AppImage
+   chmod +x Soundpad.AppImage
    ./Soundpad.AppImage
    ```
 3. Нажмите **«🎙 Вкл. микрофон для игр/звонков»** в правом верхнем углу и выберите `Soundpad_Virtual_Mic` в настройках звука игры или мессенджера.
